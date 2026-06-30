@@ -1,0 +1,6 @@
+{
+  "name": "Word Search Custom",
+  "description": "Một trò chơi tìm chữ tùy chỉnh chuyên nghiệp, hoạt động mượt mà trên mọi thiết bị.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
